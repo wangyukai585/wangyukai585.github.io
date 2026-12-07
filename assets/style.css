@@ -27,8 +27,12 @@ table { border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto;
 .scholar-link a { font-size: inherit; font-style: italic; }
 .news-list, .awards-list { padding-left: 40px; margin: 14px 0; }
 .news-list li, .awards-list li { margin: 3px 0; }
-.honors-list li { margin: 10px 0; }
-.award-details { display: block; margin-top: 3px; }
+.honors-table { width: 100%; margin: 14px 0; border-collapse: collapse; }
+.honors-table th, .honors-table td { padding: 7px 12px; text-align: left; vertical-align: top; }
+.honors-table th { font-weight: 400; color: #595959; border-bottom: 1px solid #ddd; }
+.honors-table th:first-child, .honors-table td:first-child { width: 4em; padding-left: 0; white-space: nowrap; }
+.honors-table th:last-child, .honors-table td:last-child { padding-right: 0; text-align: right; white-space: nowrap; }
+.honors-table td:first-child, .honors-table td:last-child { font-variant-numeric: tabular-nums; }
 .news-list { max-height: 160px; overflow-y: auto; }
 .visitor-map { max-width: 420px; margin: 20px auto 0; }
 .visitor-map #mapmyvisitors-widget { max-width: 100%; }
@@ -41,6 +45,7 @@ table { border: 0; border-spacing: 0; border-collapse: separate; margin: 0 auto;
 .logo-cell img { display: block; width: 70%; margin: 0 auto; }
 .experience-copy { padding: 20px; width: 70%; vertical-align: middle; }
 .experience-copy p { margin: 8px 0 0; }
+.education-degree { margin-top: 8px; }
 .institution { color: #000; }
 .institution:hover, .institution:focus { color: #f09228; }
 footer { padding: 15px 0 5px; text-align: right; }
@@ -67,6 +72,8 @@ footer p, footer a { font-size: 12px; }
   .experience-copy { width: 80%; padding: 14px 10px; }
   .news-list, .awards-list { padding-left: 22px; line-height: 1.45; }
   .news-list li, .awards-list li { margin: 6px 0; }
+  .honors-table th, .honors-table td { padding: 7px 6px; line-height: 1.45; }
+  .honors-table th:first-child, .honors-table td:first-child { width: 3em; }
   footer { padding: 10px 12px; }
 }
 @media print {
