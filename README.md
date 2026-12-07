@@ -10,6 +10,8 @@ An academic website using the Jon Barron template hosted on [GitHub Pages](https
 - `assets/documents/Yukai_Wang_CV.pdf`: downloadable CV.
 - `assets/SOURCES.md`: provenance for images and research information.
 
+Use years only in Honors and Awards. In News, use `YYYY/MM` when the month is confirmed and `YYYY` otherwise; do not infer missing months. Update the footer's date to the actual content-update date in Asia/Shanghai.
+
 No framework, package installation, build step, or external font service is required. All essential content is available without JavaScript. The Page Views section uses the owner’s original MapMyVisitors counter; `assets/visitors.js` loads it only on the public GitHub Pages hostname, so local previews do not count as visits.
 
 ## Local preview
